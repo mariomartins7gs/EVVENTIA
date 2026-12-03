@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVVENTIA — SAL2</title>
+  <style>
+    :root { --ink:#eaf5ff; --muted:#a9c0d8; --navy:#071b30; --blue:#0078d4; --teal:#02b7a6; --line:rgba(234,245,255,.18); }
+    * { box-sizing:border-box; } body { margin:0; background:#020d18; color:var(--ink); font:18px/1.45 Inter, ui-sans-serif, system-ui, sans-serif; }
+    main { min-height:100vh; display:grid; place-items:center; padding:42px; background:radial-gradient(circle at 85% 15%, #034e7c 0, transparent 30%), linear-gradient(145deg,#051b31,#02101d); }
+    .slide { display:none; width:min(1120px,100%); min-height:590px; padding:68px 74px; border:1px solid var(--line); border-radius:28px; background:rgba(5,25,44,.88); box-shadow:0 28px 80px rgba(0,0,0,.38); position:relative; }
+    .slide.active { display:block; } .eyebrow { color:var(--teal); text-transform:uppercase; letter-spacing:.14em; font-size:.78rem; font-weight:800; }
+    h1 { font-size:clamp(3.1rem,8vw,6.4rem); line-height:.94; margin:.4rem 0 1.4rem; } h2 { font-size:clamp(2rem,4vw,3.6rem); line-height:1.02; margin:.35rem 0 1.5rem; }
+    p { max-width:860px; color:var(--muted); font-size:1.25rem; } strong { color:var(--ink); } .grid { display:grid; gap:18px; grid-template-columns:repeat(3,1fr); margin-top:34px; }
+    .card { border:1px solid var(--line); padding:22px; border-radius:18px; background:rgba(255,255,255,.035); } .card b { color:var(--teal); display:block; font-size:1.05rem; margin-bottom:.45rem; }
+    ol { margin:1.5rem 0 0; padding-left:1.4rem; } li { padding:.34rem 0; color:var(--muted); font-size:1.2rem; } .tag { color:var(--teal); font-weight:800; }
+    .footer { position:absolute; inset:auto 74px 32px; display:flex; justify-content:space-between; color:var(--muted); font-size:.82rem; } kbd { border:1px solid var(--line); border-radius:5px; padding:1px 6px; }
+    @media (max-width:700px) { main { padding:12px; } .slide { min-height:92vh; padding:38px 28px; } .grid { grid-template-columns:1fr; } .footer { inset:auto 28px 22px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="slide active">
+      <div class="eyebrow">Integrated event intelligence platform</div>
+      <h1>EVVENTIA<br><span style="color:var(--teal)">SAL2</span></h1>
+      <p>Una piattaforma che collega preparazione commerciale e operatività dell’evento, mantenendo un racconto dati coerente e verificabile.</p>
+      <div class="footer"><span>Public project snapshot · 03.12.2026</span><span><kbd>←</kbd> <kbd>→</kbd> per navigare</span></div>
+    </section>
+    <section class="slide">
+      <div class="eyebrow">Proposta di valore</div><h2>Dalla pianificazione alla decisione</h2>
+      <div class="grid"><div class="card"><b>Prima dell’evento</b>Vista commerciale e KPI in lettura.</div><div class="card"><b>Durante l’evento</b>Esperienza espositore, visite e monitoraggio live.</div><div class="card"><b>Un solo quadro</b>Dati condivisi per la continuità operativa.</div></div>
+      <div class="footer"><span>EVVENTIA · SAL2</span><span>02 / 05</span></div>
+    </section>
+    <section class="slide">
+      <div class="eyebrow">Architettura</div><h2>Due percorsi, una base dati condivisa</h2>
+      <p><strong>Percorso commerciale:</strong> interfaccia low-code e viste KPI validate in sola lettura.</p>
+      <p><strong>Percorso operativo:</strong> applicazione web per interazione con espositori, visite e monitoraggio.</p>
+      <p>La condivisione del modello dati evita che preparazione e operatività lavorino come silos separati.</p>
+      <div class="footer"><span>EVVENTIA · SAL2</span><span>03 / 05</span></div>
+    </section>
+    <section class="slide">
+      <div class="eyebrow">Dimostrazione controllata</div><h2>Quattro minuti, solo evidenze solide</h2>
+      <ol><li>Valore e scenario dell’evento.</li><li>Lettura KPI commerciale validata.</li><li>Flusso espositore, visita e monitoraggio live.</li><li>Governance, confini di sicurezza e prossimi passi.</li></ol>
+      <p><span class="tag">Regola:</span> nessuna scrittura non collaudata e nessuna simulazione sui dati ufficiali.</p>
+      <div class="footer"><span>EVVENTIA · SAL2</span><span>04 / 05</span></div>
+    </section>
+    <section class="slide">
+      <div class="eyebrow">Esito SAL2</div><h2>Una base credibile per la consegna finale</h2>
+      <p>EVVENTIA viene presentata come <strong>soluzione integrata</strong>: non una semplice dashboard, ma un ponte tra attività commerciale e dati operativi dell’evento.</p>
+      <p>Il percorso verso la consegna finale resta evidence-led: ciò che è validato viene mostrato, ciò che richiede verifica viene dichiarato.</p>
+      <div class="footer"><span>EVVENTIA · SAL2</span><span>05 / 05</span></div>
+    </section>
+  </main>
+  <script>
+    const slides = [...document.querySelectorAll('.slide')]; let index = 0;
+    const show = n => { index = (n + slides.length) % slides.length; slides.forEach((s,i) => s.classList.toggle('active', i === index)); };
+    addEventListener('keydown', e => { if (['ArrowRight','PageDown',' '].includes(e.key)) show(index + 1); if (['ArrowLeft','PageUp'].includes(e.key)) show(index - 1); });
+  </script>
+</body>
+</html>
