@@ -48,16 +48,6 @@ I riferimenti operativi sono espressi con placeholder, per esempio:
 - `[ENVIRONMENT_NAME]`
 - `[SECURITY_CONTACT]`
 
-## Stato per Gate
-
-| Gate | Risultato | Stato |
-|---|---|---|
-| G1 | Contratto, modello dati, KPI e controllo accessi | Superato |
-| G2 | Percorso commerciale e dati storici verificabili | Review SAL2 |
-| G3 | Vertical slice evento e dashboard | Pianificato |
-| G4 | Qualità, privacy e hardening | Pianificato |
-| G5 | Demo riproducibile | Pianificato |
-
 ## Documentazione
 
 - [Architettura](docs/ARCHITECTURE.md)
