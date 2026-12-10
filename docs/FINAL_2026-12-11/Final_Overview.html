@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVVENTIA - Snapshot finale</title>
+  <style>
+    :root{--navy:#17324D;--navy2:#234761;--teal:#18A6A1;--blue:#3C7FC7;--cloud:#F5F8FA;--ink:#1E2A34;--muted:#60717E;--line:#D8E2E8}
+    *{box-sizing:border-box}body{margin:0;background:#DCE7EC;color:var(--ink);font:18px/1.45 Arial,Helvetica,sans-serif}main{max-width:1120px;margin:40px auto;background:var(--cloud);box-shadow:0 20px 60px rgba(23,50,77,.18)}
+    header{background:linear-gradient(125deg,var(--navy),var(--navy2));color:white;padding:72px}header b{color:#74D4CE;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}h1{font-size:4.7rem;line-height:.95;margin:18px 0}header p{max-width:760px;color:#D8E8F0;font-size:1.25rem}
+    section{padding:42px 72px;border-bottom:1px solid var(--line)}h2{color:var(--navy);font-size:2rem;margin:0 0 18px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:10px;padding:22px}.card strong{display:block;color:var(--navy);font-size:1.1rem;margin-bottom:8px}.tag{display:inline-block;background:#E4F4ED;color:#1B7F5E;border-radius:20px;padding:4px 9px;font-size:.72rem;font-weight:700;margin-bottom:10px}.warn{background:#FFF1D8;color:#9C5C00}.proto{background:#E8F0FA;color:#255B91}footer{padding:28px 72px;color:var(--muted);font-size:.85rem}
+    @media(max-width:700px){main{margin:0}.grid{grid-template-columns:1fr}header,section,footer{padding:34px 26px}h1{font-size:3.2rem}}
+  </style>
+</head>
+<body><main>
+  <header><b>Laboratorio Integrato BAD-BID, Gruppo 7</b><h1>EVVENTIA</h1><p>Snapshot pubblico della consegna finale. La soluzione collega il percorso commerciale ai dati operativi dell'evento, con regole esplicite per privacy e verificabilità.</p></header>
+  <section><h2>Baseline finale</h2><div class="grid">
+    <div class="card"><span class="tag">Dimostrabile</span><strong>Applicazione commerciale</strong>Viste KPI e percorso operativo su dati governati.</div>
+    <div class="card"><span class="tag">Dimostrabile</span><strong>Backend e database</strong>API Java, PostgreSQL e dataset sintetici per QR e tornelli.</div>
+    <div class="card"><span class="tag">Privacy</span><strong>Controllo minori</strong>Nessun dato identificativo restituito e lead nominativo bloccato.</div>
+    <div class="card"><span class="tag proto">MVP</span><strong>Telemetry Live</strong>Prossimità BLE e aggregazione locale, separata dal flusso QR.</div>
+  </div></section>
+  <section><h2>Limite esplicito</h2><div class="card"><span class="tag warn">Non collaudato</span><strong>Scrittura PostgreSQL diretta dal client low-code</strong>Il connettore è stato predisposto, ma la baseline finale non attribuisce a questo percorso uno stato operativo.</div></section>
+  <footer>EVVENTIA, snapshot pubblico del 11 dicembre 2026. Nessun dato cliente, segreto o riferimento operativo è incluso.</footer>
+</main></body></html>
