@@ -10,6 +10,15 @@ Collegare tre capacità principali:
 - acquisizione e governo dei dati dell'evento;
 - indicatori aggregati per staff ed espositori autorizzati.
 
+## Consegna finale — 11 dicembre 2026
+
+La release finale congela una baseline dimostrabile e distingue con precisione funzioni operative, prototipi e integrazioni non concluse.
+
+- [Snapshot finale](docs/FINAL_2026-12-11/README.md)
+- [Presentazione finale](docs/FINAL_2026-12-11/Final_Presentation.html)
+- [Panoramica finale](docs/FINAL_2026-12-11/Final_Overview.html)
+- [Registro pubblico delle evidenze](docs/FINAL_2026-12-11/EVIDENCE.md)
+
 ## Snapshot SAL2 — 3 dicembre 2026
 
 Lo snapshot SAL2 mostra il valore integrato della soluzione: preparazione commerciale, operatività sul campo e un modello dati condiviso. La documentazione distingue deliberatamente le funzionalità validate dalle verifiche ancora aperte in vista della consegna finale.
@@ -23,10 +32,10 @@ Il repository contiene esclusivamente:
 
 - architettura di riferimento;
 - principi del modello dati e della sicurezza;
-- roadmap per Gate e snapshot SAL2;
+- roadmap e snapshot di progetto;
 - regole di governo e pubblicazione.
 
-Non contiene codice applicativo operativo, esportazioni Power Apps, credenziali, URL operativi, dati cliente o documentazione di assegnazione individuale.
+Non contiene esportazioni Power Apps, credenziali, URL operativi, dati cliente o documentazione di assegnazione individuale.
 
 ## Architettura in breve
 
