@@ -20,9 +20,4 @@ La consegna finale presenta EVVENTIA come piattaforma didattica integrata per la
 - il repository pubblico non contiene credenziali, configurazioni di ambiente, esportazioni applicative o dati cliente;
 - i test QR pubblici documentano il codice e i dati sintetici, ma non costituiscono una suite automatica end-to-end.
 
-## Repository tecnici
-
-- [Backend e dataset BID](https://github.com/LorVur/arcade-milano-2026-g7)
-- [MVP Telemetry Live](https://github.com/mario7gs/EVVENTIA_Control_Panel)
-
 Il materiale completo della consegna didattica resta nel pacchetto trasmesso sulla FAD.
