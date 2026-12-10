@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Presentazione finale EVVENTIA, Laboratorio Integrato BAD-BID, Gruppo 7">
+  <title>EVVENTIA - Presentazione finale</title>
+  <style>
+    :root{--navy:#17324D;--teal:#18A6A1;--blue:#3C7FC7;--amber:#F2B84B;--slate:#607586;--cloud:#F5F8FA;--line:#D8E4EA;--white:#FFF;--ink:#1F2A33}
+    *{box-sizing:border-box} html,body{margin:0;min-height:100%;background:#081927;color:var(--ink);font:20px/1.42 Arial,Helvetica,sans-serif} body{overflow:hidden}
+    main{min-height:100vh;display:grid;place-items:center;padding:18px}.slide{display:none;position:relative;width:min(1280px,96vw);height:min(720px,92vh);overflow:hidden;background:var(--cloud);padding:56px 66px 62px}.slide.active{display:block}.dark{background:var(--navy);color:var(--white)}
+    .brand{width:510px;max-width:60vw;height:auto}.kicker{margin:0 0 12px;color:var(--teal);font:700 .72rem/1.2 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}h2{max-width:1080px;margin:0 0 14px;color:var(--navy);font-size:2.55rem;line-height:1.04;letter-spacing:-.045em}.dark h2{color:var(--white)}.lead{max-width:960px;margin:0;color:var(--slate);font-size:1.2rem}.dark .lead{color:#C5D8E2}.brandline{width:78px;height:6px;margin:28px 0;background:var(--teal)}
+    .cover-meta{position:absolute;left:66px;bottom:64px;color:#BFD5E1;font:600 .72rem/1.5 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}.cover-grid{position:absolute;right:55px;top:50px;width:330px;height:330px;opacity:.22;background-image:linear-gradient(rgba(255,255,255,.32) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.32) 1px,transparent 1px);background-size:33px 33px}.cover-grid:after{content:"";position:absolute;right:33px;top:66px;width:198px;height:132px;border-left:7px solid var(--teal);border-bottom:7px solid var(--teal)}
+    .flow{display:grid;grid-template-columns:1fr 72px 1.15fr 72px 1fr;align-items:stretch;margin-top:34px}.node{position:relative;min-height:250px;padding:24px;background:var(--white);border-top:7px solid var(--teal)}.node.core{border-top-color:var(--blue);background:#EAF2F8}.num{position:absolute;right:18px;top:14px;color:#C1CED5;font:700 2.8rem/1 Arial,sans-serif}.node h3{margin:0 0 14px;color:var(--navy);font-size:1.22rem}.node p{margin:0 0 18px;color:var(--slate);font-size:.92rem}.node ul{margin:0;padding:0;list-style:none;font-size:.82rem}.node li{padding:7px 0;border-top:1px solid var(--line)}.connector{display:grid;place-items:center;color:var(--blue);font:700 2.4rem/1 Arial,sans-serif}.flow-caption{display:flex;justify-content:space-between;margin-top:18px;color:var(--slate);font-size:.74rem}
+    .demo-simple{display:flex;min-height:470px;flex-direction:column;align-items:center;justify-content:center;text-align:center}.demo-simple .brand{width:470px;max-width:76vw}.demo-announcement{max-width:780px;margin:38px 0 12px;color:var(--white);font-size:1.8rem;line-height:1.18;letter-spacing:-.025em}.demo-motto{margin:0;color:var(--teal);font:700 .78rem/1.25 Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+    .results{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:34px}.result{border-top:7px solid var(--teal);padding-top:18px}.result.open{border-top-color:var(--amber)}.result h3{margin:0 0 15px;color:var(--navy);font-size:1.25rem}.result ul{margin:0;padding:0;list-style:none}.result li{display:grid;grid-template-columns:24px 1fr;gap:11px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.9rem}.result li:before{content:"✓";color:var(--teal);font-weight:700}.result.open li:before{content:"–";color:#A86B00}.evidence{margin-top:19px;color:var(--slate);font-size:.72rem}
+    .close-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:end;margin-top:42px}.close-statement{max-width:700px;color:var(--white);font-size:1.7rem;line-height:1.24;letter-spacing:-.025em}.close-statement strong{color:var(--teal)}.team{padding-left:22px;border-left:4px solid var(--teal);color:#C7D9E3;font-size:.78rem}.team strong{display:block;margin-bottom:8px;color:var(--white);font-size:.9rem}.repo{margin-top:28px;color:#91B4C7;font:400 .68rem/1.4 "Courier New",monospace}
+    .footer{position:absolute;left:66px;right:66px;bottom:20px;display:flex;align-items:center;justify-content:space-between;padding-top:9px;border-top:1px solid var(--line);color:#6D8290;font-size:.64rem}.dark .footer{border-color:#3D596C;color:#9DB4C1}.footer-brand{font-weight:700;letter-spacing:.08em}.progress{display:flex;gap:6px}.progress i{display:block;width:22px;height:3px;background:#B9C8D1}.progress i.on{background:var(--teal)}
+    .notes{display:none;position:absolute;z-index:5;inset:30px;padding:32px 38px;overflow:auto;background:rgba(7,23,34,.97);color:var(--white);border-left:8px solid var(--teal)}.notes.show{display:block}.notes h3{margin:0 0 16px;color:var(--teal)}.notes p{max-width:920px;margin:0 0 16px;font-size:1rem}.notes small{color:#AFC4D0}.hint{position:fixed;right:24px;bottom:7px;color:#8CA3B1;font-size:11px}
+    @media(max-width:850px){body{overflow:auto}.slide{height:auto;min-height:92vh;padding:38px 28px 62px}.brand{max-width:90vw}.cover-grid{display:none}.flow,.demo-layout,.results,.close-grid{grid-template-columns:1fr}.connector{transform:rotate(90deg);height:45px}.footer{left:28px;right:28px}.cover-meta{left:28px}.console{margin-bottom:20px}}@media print{body{overflow:visible;background:white}main{display:block;padding:0}.slide{display:block!important;width:100%;height:100vh;page-break-after:always}.hint,.notes{display:none!important}}
+  </style>
+</head>
+<body>
+<main>
+  <section class="slide dark active">
+    <div class="cover-grid" aria-hidden="true"></div>
+    <svg class="brand" viewBox="0 0 900 260" role="img" aria-label="EVVENTIA Event Intelligence Platform">
+      <path d="M160 38H79C51 38 38 51 38 79v102c0 28 13 41 41 41h81" fill="none" stroke="#FFF" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><path d="M39 130h98" fill="none" stroke="#FFF" stroke-width="21" stroke-linecap="round"/>
+      <circle cx="182" cy="38" r="11" fill="#18A6A1"/><circle cx="159" cy="130" r="11" fill="#18A6A1"/><circle cx="182" cy="222" r="11" fill="#18A6A1"/>
+      <text x="258" y="151" fill="#FFF" font-family="Arial" font-size="80" font-weight="700">E<tspan fill="#18A6A1">VV</tspan>ENTIA</text><text x="264" y="200" fill="#BFD5E1" font-family="Arial" font-size="23" font-weight="600" letter-spacing="3">EVENT INTELLIGENCE PLATFORM</text>
+    </svg>
+    <div class="brandline"></div>
+    <p class="lead">Gestione commerciale e dati operativi nello stesso percorso di evento.</p>
+    <div class="cover-meta">Laboratorio Integrato BAD-BID<br>Gruppo 7, 11 dicembre 2026</div>
+    <div class="footer"><span class="footer-brand">EVENTI CONNESSI. DECISIONI CHIARE.</span><span class="progress"><i class="on"></i><i></i><i></i><i></i><i></i></span></div>
+    <aside class="notes"><h3>1. Apertura, 2 minuti</h3><p>EVVENTIA nasce da una domanda semplice: come colleghiamo il lavoro commerciale prima dell'evento con ciò che accade durante l'evento?</p><p>Il progetto unisce il nodo BAD, il nodo BID e un MVP di telemetria. Mostriamo il percorso funzionante, poi dichiariamo i limiti rimasti.</p></aside>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Il sistema in una schermata</p><h2>Il dato attraversa commerciale, backend e operatività</h2><p class="lead">Le interfacce cambiano. Il modello relazionale e le regole restano condivisi.</p>
+    <div class="flow" role="img" aria-label="Flusso EVVENTIA tra nodo BAD, nodo BID e operatività evento">
+      <article class="node"><span class="num">01</span><h3>Nodo BAD</h3><p>EVVENTIA Commerciale</p><ul><li>KPI e portafoglio espositori</li><li>Preventivi, contratti, acconti</li><li>Canvas mobile e bilingue</li></ul></article>
+      <div class="connector">›</div>
+      <article class="node core"><span class="num">02</span><h3>Nodo BID</h3><p>API Java e PostgreSQL</p><ul><li>Modello dati condiviso</li><li>Autorizzazioni e validazioni</li><li>Biglietti e passaggi sintetici</li></ul></article>
+      <div class="connector">›</div>
+      <article class="node"><span class="num">03</span><h3>Evento</h3><p>Controllo e osservazione</p><ul><li>Confronto QR con biglietti</li><li>Privacy per i minori</li><li>Telemetry Live, MVP separato</li></ul></article>
+    </div>
+    <div class="flow-caption"><span>Preparazione commerciale</span><span>Fonte dati governata</span><span>Operatività sul campo</span></div>
+    <div class="footer"><span class="footer-brand">EVVENTIA</span><span class="progress"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div>
+    <aside class="notes"><h3>2. Architettura, 4 minuti</h3><p>A sinistra la Power App del nodo BAD. Al centro il nodo BID espone servizi e conserva il modello relazionale. A destra arrivano i casi operativi, tra cui QR e telemetria.</p><p>La baseline stabile della Power App è la versione 81. Le letture arrivano da Supabase/PostgreSQL. Le scritture dimostrabili restano nel perimetro Dataverse.</p></aside>
+  </section>
+
+  <section class="slide dark">
+    <p class="kicker">Demo live, circa 9 minuti</p>
+    <div class="demo-simple">
+      <svg class="brand" viewBox="0 0 900 260" role="img" aria-label="EVVENTIA Event Intelligence Platform"><path d="M160 38H79C51 38 38 51 38 79v102c0 28 13 41 41 41h81" fill="none" stroke="#FFF" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><path d="M39 130h98" fill="none" stroke="#FFF" stroke-width="21" stroke-linecap="round"/><circle cx="182" cy="38" r="11" fill="#18A6A1"/><circle cx="159" cy="130" r="11" fill="#18A6A1"/><circle cx="182" cy="222" r="11" fill="#18A6A1"/><text x="258" y="151" fill="#FFF" font-family="Arial" font-size="80" font-weight="700">E<tspan fill="#18A6A1">VV</tspan>ENTIA</text><text x="264" y="200" fill="#BFD5E1" font-family="Arial" font-size="23" font-weight="600" letter-spacing="3">EVENT INTELLIGENCE PLATFORM</text></svg>
+      <p class="demo-announcement">A seguire, dimostrazione live della piattaforma.</p>
+      <p class="demo-motto">Eventi connessi. Decisioni chiare.</p>
+    </div>
+    <div class="footer"><span class="footer-brand">EVVENTIA</span><span class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+    <aside class="notes"><h3>3. Demo, 9 minuti</h3><p>La dimostrazione live viene condotta dal team, scegliendo il percorso più adatto al contesto.</p><small>Non aprire il connettore di scrittura PostgreSQL. Non usare la bozza Power Apps v83.</small></aside>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Esito della consegna</p><h2>EVVENTIA separa risultati e lavoro ancora aperto</h2><p class="lead">Ogni affermazione della demo corrisponde a un'evidenza disponibile.</p>
+    <div class="results">
+      <section class="result"><h3>Dimostrabile</h3><ul><li>Power Apps v81 con KPI e percorso commerciale</li><li>API, database e dataset QR sintetico</li><li>Controllo minori nel servizio di scansione</li><li>Telemetry Live come MVP autonomo</li></ul></section>
+      <section class="result open"><h3>Da completare</h3><ul><li>Scrittura diretta da Canvas a PostgreSQL</li><li>Collaudo QR end-to-end indipendente</li><li>Esportazione finale delle soluzioni Power Apps</li><li>Hardening della telemetria per uso produttivo</li></ul></section>
+    </div>
+    <p class="evidence">QR minori: revisione del commit b853bdf e conferma manuale dell'autore. Nel repository non risulta una suite automatica pubblicata.</p>
+    <div class="footer"><span class="footer-brand">EVVENTIA</span><span class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div>
+    <aside class="notes"><h3>4. Risultato e limiti, 3 minuti</h3><p>Possiamo dimostrare la baseline BAD, il modello BID, il controllo minori e l'MVP Telemetry Live.</p><p>La scrittura diretta su PostgreSQL non ha completato il collaudo. Non la presentiamo come funzione operativa. Anche il QR manca di una prova end-to-end indipendente.</p></aside>
+  </section>
+
+  <section class="slide dark">
+    <p class="kicker">Consegna finale</p>
+    <div class="close-grid">
+      <div>
+        <svg class="brand" viewBox="0 0 900 260" role="img" aria-label="EVVENTIA Event Intelligence Platform"><path d="M160 38H79C51 38 38 51 38 79v102c0 28 13 41 41 41h81" fill="none" stroke="#FFF" stroke-width="21" stroke-linecap="round"/><path d="M39 130h98" fill="none" stroke="#FFF" stroke-width="21" stroke-linecap="round"/><circle cx="182" cy="38" r="11" fill="#18A6A1"/><circle cx="159" cy="130" r="11" fill="#18A6A1"/><circle cx="182" cy="222" r="11" fill="#18A6A1"/><text x="258" y="151" fill="#FFF" font-family="Arial" font-size="80" font-weight="700">E<tspan fill="#18A6A1">VV</tspan>ENTIA</text><text x="264" y="200" fill="#BFD5E1" font-family="Arial" font-size="23" font-weight="600" letter-spacing="3">EVENT INTELLIGENCE PLATFORM</text></svg>
+        <p class="close-statement">Consegniamo una base integrata, documentata e <strong>verificabile</strong>.</p><p class="repo">github.com/mariomartins7gs/EVVENTIA</p>
+      </div>
+      <div class="team"><strong>Gruppo 7</strong>BAD: Mario Martins, Giorgio Calogero, Samuel Hounkpatin, Othmane Sakhi<br><br>BID: Matteo Lissiotto, Gino Galarza, Lorenzo Vurchio</div>
+    </div>
+    <div class="footer"><span class="footer-brand">EVENTI CONNESSI. DECISIONI CHIARE.</span><span class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+    <aside class="notes"><h3>5. Chiusura, 2 minuti</h3><p>Il risultato del laboratorio è una base condivisa: un percorso commerciale, un modello dati e una sperimentazione sui flussi. La documentazione distingue ciò che funziona da ciò che richiede sviluppo futuro.</p><p>Ringraziamo il team, i docenti e il referente cliente. Siamo disponibili per le domande.</p></aside>
+  </section>
+</main>
+<div class="hint">← → navigazione, N note, F schermo intero</div>
+<script>
+  const slides=[...document.querySelectorAll('.slide')]; let index=0;
+  function show(next){index=(next+slides.length)%slides.length;slides.forEach((slide,i)=>slide.classList.toggle('active',i===index));}
+  addEventListener('keydown',event=>{if(['ArrowRight','PageDown',' '].includes(event.key))show(index+1);if(['ArrowLeft','PageUp'].includes(event.key))show(index-1);if(event.key.toLowerCase()==='n')slides[index].querySelector('.notes')?.classList.toggle('show');if(event.key.toLowerCase()==='f')document.documentElement.requestFullscreen?.();});
+</script>
+</body></html>
